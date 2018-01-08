@@ -25,6 +25,7 @@ ________________________________________________________________________________
 ### Scenario 6 :<br /><br />
 ![Scenario 6 :](https://github.com/dtnking/Dynamic-AVL/blob/master/image/scenario6.svg)<br /><br />
 ______________________________________________________________________________________________________<br /><br />
+Adding involved rotation: <br />
 ### Scenario 7 :<br /><br />
 ![Scenario 7 :](https://github.com/dtnking/Dynamic-AVL/blob/master/image/scenario7.svg)<br /><br />
 ______________________________________________________________________________________________________<br /><br />
