@@ -1,5 +1,5 @@
 Following are the scenarios that change the structure of the tree.<br />
-![#13eaeaff](https://placehold.it/15/13eaeaff/000000?text=+) `#13eaeaff`
+![#13eaeaff](https://placehold.it/15/13eaeaff/000000?text=+) `Direction of the rotation
 ### Scenario 1 :<br /><br />
 ![Scenario 1 :](https://github.com/dtnking/Dynamic-AVL/blob/master/image/scenario1.svg)<br /><br />
 ______________________________________________________________________________________________________<br /><br />
