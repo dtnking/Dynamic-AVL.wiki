@@ -1,5 +1,6 @@
 Following are the scenarios that change the structure of the tree.<br />
-![#13eaeaff](https://placehold.it/15/13eaeaff/000000?text=+) `Direction of the rotation
+![#13eaeaff](https://placehold.it/15/13eaeaff/000000?text=+) Direction of the rotation<br />
+![#4be502ff](https://placehold.it/15/4be502ff/000000?text=+) Working flow of the relative and cummulative value of the added value<br />
 ### Scenario 1 :<br /><br />
 ![Scenario 1 :](https://github.com/dtnking/Dynamic-AVL/blob/master/image/scenario1.svg)<br /><br />
 ______________________________________________________________________________________________________<br /><br />
