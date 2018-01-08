@@ -1,8 +1,7 @@
 ### Detail<br />
 Example of a single node:<br />
-![#13eaeaff](https://github.com/dtnking/Dynamic-AVL/blob/master/image/drawing.svg)<br />
-The digit in ![#0000ffff](https://placehold.it/15/0000ffff/000000?text=+) is the balance factor of the node.<br />
-The digit in ![#ff0000ff](https://placehold.it/15/ff0000ff/000000?text=+) is the absolute value of the node.<br />
+![#13eaeaff](https://github.com/dtnking/Dynamic-AVL/blob/master/image/drawing.svg)<br /><br />
+
 ![#13eaeaff](https://placehold.it/15/13eaeaff/000000?text=+) Direction of the rotation<br />
 ![#4be502ff](https://placehold.it/15/4be502ff/000000?text=+) Working flow of the relative and cummulative value of the added value<br />
 ![#dd00e0ff](https://placehold.it/15/dd00e0ff/000000?text=+) Working flow of how the added node affects the relative/cummulative value of other node <br />
