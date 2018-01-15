@@ -1,4 +1,4 @@
-The replacer for the removed node will be the one that is to the right sided of the node, which mean that the replacer will be greater than the node but is the smallest among the right hand side child. <br />
+The replacer for the removed node is the one greater than the removed node but is the smallest of the right-hand side child of the node. <br />
 Following are the scenarios that change the structure of the tree.<br />
 ![#00e003ff](https://placehold.it/15/00e003ff/000000?text=+) Working flow of how the removed node affect the _**relative**_ value of other node<br />
 ![#dd00e0ff](https://placehold.it/15/dd00e0ff/000000?text=+) Working flow of how the removed node affect the _**cummulative**_ value of other node<br />
