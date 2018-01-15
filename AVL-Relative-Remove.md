@@ -3,7 +3,7 @@ Following are the scenarios that change the structure of the tree.<br />
 ![#00e003ff](https://placehold.it/15/00e003ff/000000?text=+) Working flow of how the removed node affect the _**relative**_ value of other node<br />
 ![#dd00e0ff](https://placehold.it/15/dd00e0ff/000000?text=+) Working flow of how the removed node affect the _**cummulative**_ value of other node<br />
 ### Scenario 1 :<br />
-In this scenario, the removed node is **7**, since node 7 **has** child linking it, a replacer is needed. The replacer in this case will be **6** which is greater than 7 but smaller than 10.<br /><br />
+In this scenario, the removed node is **7**, since node 7 **has** child linking it, a replacer is needed. The replacer in this case will be **10** which is greater than 7 and it is the smallest among the right child.<br /><br />
 ![Scenario 1 :](https://github.com/dtnking/Dynamic-AVL/blob/master/image/scenarioDelete1.svg)<br /><br />
 ______________________________________________________________________________________________________<br /><br />
 ### Scenario 2 :<br />
