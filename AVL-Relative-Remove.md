@@ -1,6 +1,6 @@
 Following are the scenarios that change the structure of the tree.<br />
-![#00e003ff](https://placehold.it/15/00e003ff/000000?text=+) Direction of the rotation<br />
-![#dd00e0ff](https://placehold.it/15/dd00e0ff/000000?text=+) Working flow of the relative and cummulative value of the added value<br />
+![#00e003ff](https://placehold.it/15/00e003ff/000000?text=+) Working flow of how the removed node affect the **relative** value of other node<br />
+![#dd00e0ff](https://placehold.it/15/dd00e0ff/000000?text=+) Working flow of how the removed node affect the **cummulative** value of other node<br />
 ### Scenario 1 :<br /><br />
 ![Scenario 1 :](https://github.com/dtnking/Dynamic-AVL/blob/master/image/scenarioDelete1.svg)<br /><br />
 ______________________________________________________________________________________________________<br /><br />
