@@ -53,3 +53,15 @@ ________________________________________________________________________________
 ### Scenario 15 :<br /><br />
 ![Scenario 15 :](https://github.com/dtnking/Dynamic-AVL/blob/master/image/scenario15.svg)<br /><br />
 ______________________________________________________________________________________________________<br /><br />
+### Scenario 16 :<br /><br />
+![Scenario 16 :](https://github.com/dtnking/Dynamic-AVL/blob/master/image/scenario16.svg)<br /><br />
+______________________________________________________________________________________________________<br /><br />
+### Scenario 17 :<br /><br />
+![Scenario 17 :](https://github.com/dtnking/Dynamic-AVL/blob/master/image/scenario17.svg)<br /><br />
+______________________________________________________________________________________________________<br /><br />
+### Scenario 18 :<br /><br />
+![Scenario 18 :](https://github.com/dtnking/Dynamic-AVL/blob/master/image/scenario18.svg)<br /><br />
+______________________________________________________________________________________________________<br /><br />
+### Scenario 19 :<br /><br />
+![Scenario 19 :](https://github.com/dtnking/Dynamic-AVL/blob/master/image/scenario19.svg)<br /><br />
+______________________________________________________________________________________________________<br /><br />
