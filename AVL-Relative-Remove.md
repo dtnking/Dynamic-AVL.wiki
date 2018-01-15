@@ -2,7 +2,8 @@ The replacer for the removed node is the one greater than the removed node but i
 Following are the scenarios that change the structure of the tree.<br />
 ![#00e003ff](https://placehold.it/15/00e003ff/000000?text=+) Working flow of how the removed node affect the _**relative**_ value of other node<br />
 ![#dd00e0ff](https://placehold.it/15/dd00e0ff/000000?text=+) Working flow of how the removed node affect the _**cummulative**_ value of other node<br />
-### Scenario 1 :<br /><br />
+### Scenario 1 :<br />
+In this scanerio, the removed node is 7, so the replacer will be 6 which is greater than 7 but smaller than 10.<br /><br />
 ![Scenario 1 :](https://github.com/dtnking/Dynamic-AVL/blob/master/image/scenarioDelete1.svg)<br /><br />
 ______________________________________________________________________________________________________<br /><br />
 ### Scenario 2 :<br /><br />
