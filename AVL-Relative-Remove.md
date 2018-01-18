@@ -32,4 +32,18 @@ ________________________________________________________________________________
 ### Scenario 9 :<br /><br />
 ![Scenario 9 :](https://github.com/dtnking/Dynamic-AVL/blob/master/image/scenarioDelete9.svg)<br /><br />
 ______________________________________________________________________________________________________<br /><br />
-
+### Scenario 10 :<br /><br />
+![Scenario 10 :](https://github.com/dtnking/Dynamic-AVL/blob/master/image/scenarioDelete10.svg)<br /><br />
+______________________________________________________________________________________________________<br /><br />
+### Scenario 11 :<br /><br />
+![Scenario 11 :](https://github.com/dtnking/Dynamic-AVL/blob/master/image/scenarioDelete11.svg)<br /><br />
+______________________________________________________________________________________________________<br /><br />
+### Scenario 12 :<br /><br />
+![Scenario 12 :](https://github.com/dtnking/Dynamic-AVL/blob/master/image/scenarioDelete12.svg)<br /><br />
+______________________________________________________________________________________________________<br /><br />
+### Scenario 13 :<br /><br />
+![Scenario 13 :](https://github.com/dtnking/Dynamic-AVL/blob/master/image/scenarioDelete13.svg)<br /><br />
+______________________________________________________________________________________________________<br /><br />
+### Scenario 14 :<br /><br />
+![Scenario 14 :](https://github.com/dtnking/Dynamic-AVL/blob/master/image/scenarioDelete14.svg)<br /><br />
+______________________________________________________________________________________________________<br /><br />
