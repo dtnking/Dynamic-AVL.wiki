@@ -47,3 +47,6 @@ ________________________________________________________________________________
 ### Scenario 14 :<br /><br />
 ![Scenario 14 :](https://github.com/dtnking/Dynamic-AVL/blob/master/image/scenarioDelete14.svg)<br /><br />
 ______________________________________________________________________________________________________<br /><br />
+### Scenario 15 :<br /><br />
+![Scenario 15 :](https://github.com/dtnking/Dynamic-AVL/blob/master/image/scenarioDelete15.svg)<br /><br />
+______________________________________________________________________________________________________<br /><br />
